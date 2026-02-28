@@ -1,0 +1,101 @@
+@use "../../../src/scss/variables";
+
+#header_container{
+    position:fixed;
+    top: 0;
+    left: 0;
+    z-index: 5;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 7px;
+    padding-bottom: 5px;
+}
+
+#header_container.scrolled {
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#header__category--left{
+    margin-left: 50px;
+    cursor: pointer;
+    font-size: 17px;
+    width: 120px;
+    border: 1px variables.$color_gray solid;
+    border-radius: 20px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding-bottom: 2px;
+}
+
+#header__logo--center{
+    margin-left: 140px;
+}
+
+#header__logo--logo{
+    cursor: pointer;
+}
+
+#header__right{
+    display: flex;
+    align-items: center;
+}
+
+#header__search--icon{
+    position: relative;
+    z-index: 2;
+    left: 0;
+    top: 5px;
+}
+
+#header__search--input{
+    position: relative;
+
+    line-height: 30px;
+    width: 200px;
+    font-size: 15px;
+    
+    z-index: 1;
+    left: -35px;
+
+    border: none;
+    border: 1px solid variables.$color_gray;
+    outline: none;
+    box-shadow: none; 
+    border-radius: 30px;
+    padding-left: 40px;
+}
+
+#header__cart{
+    margin-right: 40px;
+    position: relative;
+}
+#header__cart{
+    cursor: pointer;
+}
+
+#header__cart--quantity{
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background-color: variables.$color_cart_quantity;
+    color: white;
+    border-radius: 50%;
+    left: 12px;
+    top: -2px;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}

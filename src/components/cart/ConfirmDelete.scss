@@ -1,0 +1,92 @@
+@use "../../../src/scss/variables";
+
+#confirm_container{
+    width: 350px;
+    height: 230px;
+    border: 1px variables.$color_gray solid;
+    border-radius: 15px;
+    background-color: white;
+    padding: 10px 15px 0 15px;
+}
+
+.fade-in-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    animation: fadeInScale 0.4s ease-out forwards;
+}
+
+@keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#confirm_container__header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    margin: 5px 0 15px 0;
+    
+}
+
+#confirm_container--close_x{
+    border: 1px variables.$color_gray solid;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+#confirm_container--close_x:hover{
+    background-color: variables.$color_gray;
+}
+
+#confirm_container__body{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#confirm_container__footer{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#confirm_container__footer--no,
+#confirm_container__footer--delete{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 30px;
+    cursor: pointer;
+    border: 1px solid variables.$color_gray;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+#confirm_container__footer--delete{
+    border: 1px solid rgb(236, 178, 139);
+}
+
+#confirm_container__footer--no:hover{
+    background-color: variables.$color_gray;
+}
+
+#confirm_container__footer--delete{
+    background-color: variables.$color_btn_submit;
+}
+
+#confirm_container__footer--delete:hover{
+    background-color: variables.$color_hover_btn_submit;
+}
+

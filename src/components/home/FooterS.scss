@@ -1,0 +1,170 @@
+
+@use "../../../src/scss/variables";
+
+#footer_container {
+    padding: 25px 70px;
+    background-color: variables.$color_background_footer;
+    color: white;
+}
+
+#footer_container__lienhe {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.footer_container__lienhe--column1{
+    flex : 2;
+    text-align : justify;
+}
+
+.footer_container__lienhe--column2{
+    flex : 2.5;
+}
+
+.footer_container__lienhe--column3{
+    flex : 2;
+}
+
+#footer_container__lienhe--yodyxinchao{
+    font-size: 20px;
+    margin-top: 5px;
+    margin-bottom: -8px;
+}
+
+#footer_container__lienhe--lienhe{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer_container__lienhe__cellp{
+    display: inline-block;
+    width: 60%;
+}
+
+.footer_container__lienhe__cellt{
+    display: inline-block;
+    width: 40%;
+}
+
+.footer_container__lienhe__cell--icon{
+    display: inline-block;
+    width: 60px;
+    position: relative;
+    top: 15px;
+    right: -10px;
+}
+
+.footer_container__lienhe__cell--name{
+    display: inline-block;
+    width: calc(100% - 60px);
+    margin: 0;
+}
+
+.footer_container__lienhe__cell--content
+{
+    width: calc(100% - 60px);
+    margin-left: 60px;
+    margin-top: 0;
+}
+
+#footer_container__lienhe--app{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+hr{
+    height: 0.5px;
+    background-color: rgb(17, 17, 88);
+    border: none;
+}
+
+#footer_container__thongtinchitiet{
+    line-height: 4ex;
+}
+
+.footer_container__thongtinchitiet--item{
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.footer_container__thongtinchitiet--right{
+    margin-left: 5px;
+    display: inline-block;
+    width: 49%;
+    text-align: right;
+}
+
+.footer_container__thongtinchitiet--left{
+    display: inline-block;
+    width: 49%;
+    text-align: left;
+}
+
+.footer_container__thongtinchitiet--content{
+    padding-left: 25px;
+}
+
+.footer_container__doanhnghiep--left {
+    display: inline-block;
+    width: 70%;
+}
+
+.footer_container__doanhnghiep--right {
+    display: inline-block;
+    width: 30%;
+    text-align: right;
+}
+
+.footer_container__doanhnghiep--right-img{
+    margin-top: 15px;
+    margin-right: 20px;
+}
+
+.footer_container__doanhnghiep--right-img img{
+    height: 45px;
+}
+
+#footer_container__lienhe--icon{
+    color: black;
+    position: relative;
+    left: 15px;
+    top: 2px;
+    z-index: 2;
+}
+
+#footer_container__lienhe--input,
+#footer_container__lienhe--button {
+    height: 35px;
+    padding: 0;
+    border: none;
+    line-height: 40px;
+    font-size: 14px;
+    box-sizing: border-box;
+    border-radius: 30px;
+}
+
+#footer_container__lienhe--hopthu{
+    display: flex;
+    align-items: center;
+}
+
+#footer_container__lienhe--input {
+    position: relative;
+    width: 260px;
+    left: -20px;
+    z-index: 1;
+    padding-left: 45px;
+    margin-right: -10px;
+}
+
+#footer_container__lienhe--button {
+    width: 130px;
+    background-color: variables.$color_btn_submit;
+    cursor: pointer;
+}
+
+#footer_container__lienhe--button:hover{
+    background-color: variables.$color_hover_btn_submit;
+}

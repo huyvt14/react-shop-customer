@@ -1,0 +1,81 @@
+@use "../../../src/scss/variables";
+
+#sizeguide__container{
+    overflow: hidden;
+    border-radius: 20px;
+    width: 420px;
+    height: 600px;
+    border: 1px solid variables.$color_gray;
+    background-color: white;
+}
+
+#sizeguide__container--header{
+    width: auto;
+    height: 40px;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 16px 0 16px;
+}
+
+#sizeguide__container--header_exit{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 1px variables.$color_gray solid;
+}
+
+#sizeguide__container--header_exit:hover{
+    background-color: variables.$color_gray;
+}
+
+#sizeguide__container--navigation{
+    width: auto;
+    height: 40px;
+    margin: 16px;
+    display: flex;
+    align-items: center;
+    background-color: variables.$color_gray;
+    border-radius: 30px;
+    border: 1px variables.$color_gray solid;
+}
+
+.sizeguide__navigation--item{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.sizeguide__navigation--item_selected{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+#sizeguide__container--content{
+    width: auto;
+    padding: 0px 16px;
+    height: 480px;
+
+}
+
+.sizeguide__item--container{
+    width: auto;
+    height: 480px;
+    overflow-y: scroll;
+    scrollbar-width: thin;  
+}
+
+.sizeguide__item--image{
+    width: 100%;
+}

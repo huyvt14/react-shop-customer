@@ -1,0 +1,27 @@
+#homepage_container{
+    position: relative;
+    z-index: 0;
+}
+
+#homepage_container--message{
+    position: absolute;
+    top: 80px;
+    z-index: 1;
+    right: 2%;
+    background-color: rgb(42, 183, 42);
+    border-radius: 15px;
+    border: 1px solid rgb(82, 216, 84);
+    padding: 0 20px;
+    height: 30px;
+}
+
+#message_container{
+    display: flex;
+    justify-content: center;
+}
+
+#message_container--content{
+    color: white;
+    padding: 5px 5px;
+    margin: 0;
+}

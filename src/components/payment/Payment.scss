@@ -1,0 +1,234 @@
+@use "../../../src/scss/variables";
+
+#payment__header,#payment__title{
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-bottom: 1px solid variables.$color_gray;
+}
+
+#payment__header--img{
+    height: 35px;
+    cursor: pointer;
+}
+
+#payment__title{
+    font-size: 22px;
+    position: relative;
+}
+
+#payment__title--mt{
+    position: absolute;
+    left: 10%;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#payment_body{
+    display: flex;
+    justify-content: center;
+    margin: 30px 140px;
+    gap: 25px;
+}
+
+#payment_body__paymentmethod{
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+}
+
+#payment_body_left{
+    flex : 2;
+    height: fit-content;
+}
+
+#payment_content__right{
+    flex : 1.1;
+    padding: 30px 25px;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    font-size: 18px;
+}
+
+#payment__payer,#payment__detail_order,
+#payment_content__right{
+    border-radius: 20px;
+    border: 1px variables.$color_gray solid;
+}
+#payment__payer--title,
+#payment__detail_order--title{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+#payment__payer{
+    padding: 0 15px;
+}
+
+#payment__detail_order--title{
+    padding-left:15px;
+}
+
+.payment__payer--input{
+    font-size: 14px;
+    height: 35px;
+    border: 1px solid rgb(219, 211, 211);
+    user-select: none;
+    padding-left: 20px;
+    line-height: 40px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.payment__payer--input_note{
+    height: 80px;
+    border-radius: 20px;
+}
+
+.payment__payer--warning{
+    font-size: 10px;
+    color: red;
+    margin-left: 10px;
+}
+
+
+#payment__detail_order{
+    margin-top: 30px;
+}
+
+.payment__left_item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px;
+    height: 190px;
+}
+
+.payment__left_item--image{
+    width: 140px;
+    border-radius: 5px;
+}
+
+.payment_item__left{
+    height: 100%;
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.payment_item__left--name{
+    margin: 0;
+    font-size: 22px;
+}
+
+.payment_item__left--color_size{
+    padding: 5px;
+    font-size: 14px;
+    border-radius: 20px;
+    border: 1px solid variables.$color_gray;
+    width: fit-content;
+    cursor: pointer;
+}
+
+.payment_item__right{
+    height: 100%;
+    flex: 1;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: end;
+}
+
+#payment_method{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid variables.$color_gray;
+    cursor: pointer;
+}
+
+.payment_method--img {
+    margin-left: 10px;
+    height: 30px;
+}
+
+.payment_method--mt {
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+.payment_item__right--price{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.payment_item__right--sale_original{
+    text-decoration: line-through;
+    opacity: 20%;
+}
+
+#payment_content__right--order{
+    height: 40px;
+    background-color: variables.$color_btn_submit;
+    cursor: pointer;
+    width: 400px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 18px;
+    padding: 0;
+    line-height: 40px;
+    box-sizing: border-box;
+    border-radius: 30px;
+}
+
+#payment_content__right--order:hover {
+    background-color: variables.$color_hover_btn_submit;
+}
+
+
+#payment_content__right--ship{
+    display: flex;
+    align-items: center;
+}
+
+#payment_content__right--sale{
+    border-bottom: 1px variables.$color_gray dotted;
+    padding-bottom: 15px;
+}
+
+#payment_content__right--price,
+#payment_content__right--sale,
+#payment_content__right--price{
+    display: flex;
+    justify-content: space-between;
+}
+
+#payment_content__right--saving{
+    margin-left: auto;
+    font-size: 14px;
+}
+
+.payment_content__price{
+    font-weight: bold;
+}

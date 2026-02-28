@@ -1,0 +1,37 @@
+.main_image--title{
+    margin-top: 50px;
+    font-size: 32px;
+    font-weight: bold;
+    margin-left: 30px;
+    margin-bottom: 5px;
+}
+
+#main_image2main_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main__image2main{
+    border-radius: 10px;
+}
+
+.outside1, .outside2{
+    position: absolute;
+    z-index: 1;
+    width: 25%;
+}
+
+.outside1{
+    left: 0;
+}
+
+.outside2{
+    right: 0;
+}
+
+.center{
+    width: 30%;
+    position: relative;
+    z-index: 2;
+}

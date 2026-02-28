@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+# Giao diện trang web thời trang (mẫu Yody).
+## 1 Ngôn ngữ & Công nghệ sử dụng
+* HTML5, SCSS, JavaScript
+* Framework React.js (Class component)
+* Gọi API RESTful
+## 2 Chức năng giao diện đã thực hiện
+* Trang chủ giới thiệu về Yody. <br>
+    slide ảnh <br>
+![home](./public/static/img_readme/home1.jpg)<br>
+![home](./public/static/img_readme/home2.jpg)<br>
+    video <br>
+![home](./public/static/img_readme/home3.jpg)<br>
+![home](./public/static/img_readme/home4.jpg)<br>
+    footer <br>
+![footer](./public/static/img_readme/footer.jpg)<br>
+    * Header có: <br>
+    ![header](./public/static/img_readme/header.jpg)<br>
+    khi tìm kiếm sản phẩm: hiện ra các sản phẩm <br>
+    ![header](./public/static/img_readme/header_search.jpg)<br>
+    khi nhấn xem tất cả: -> chuyển sang <br>
+    ![header](./public/static/img_readme/result_search_product.jpg)<br>
+    Header cũng có thể lựa chọn các chỉ mục trên màn hình: <br>
+    ![header](./public/static/img_readme/header2.jpg)<br>
+    Chọn nữ -> chuyển trang <br>
+    ![header](./public/static/img_readme/product.jpg)<br>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+* Tìm kiếm hiển thị các sản phẩm. <br>
+    ![search_product](./public/static/img_readme/product.jpg)<br>
+    có các lựa chọn trên navigation để chọn vào các mục con có phân trang
 
-## Available Scripts
+* Trang chi tiết sản phẩm.
+    ![product_detail](./public/static/img_readme/product_detail.jpg)<br>
+    khi nhấn vào hướng dẫn chọn size
+    ![product_detail](./public/static/img_readme/product_detail_size.jpg)<br>
+    khi thêm vào giỏ hàng -> thông báo
+    ![product_detail](./public/static/img_readme/product_detail_addtocart.jpg)<br>
+* Giỏ hàng
+    ![cart](./public/static/img_readme/cart.jpg)<br>
+    khi nhấn xóa 1 sản phẩm -> xác nhận xóa
+    ![cart](./public/static/img_readme/cart_remove.jpg)<br>
+    khi muốn chọn màu sắc hay kích thước sản phẩm
+    ![cart](./public/static/img_readme/cart_update.jpg)<br>
+* Thanh toán
+    ![payment](./public/static/img_readme/order.jpg)<br>
+    có thể chọn phương thức thành toán <br>
+    ![payment](./public/static/img_readme/order_payment_method.jpg)<br>
+    nhấn đặt hàng chuyển giao diện tích hợp thanh toán bên thứ 3 <br>
 
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 3 Cấu trúc thư mục
+* Tổng quan <br>
+![structure](./public/static/img_readme/structure.jpg)<br>
+* trong src/components có <br>
+    * cart <br>
+    ![src/components/cart](./public/static/img_readme/s_cart.jpg)<br>
+    * home <br>
+    ![src/components/home](./public/static/img_readme/s_home.jpg)<br>
+    * payment <br>
+    ![src/components/payment](./public/static/img_readme/s_payment.jpg)<br>
+    * product <br>
+    ![src/components/product](./public/static/img_readme/s_product.jpg)<br>
+* trong src/page có <br>
+    ![src/page](./public/static/img_readme/s-page.jpg)<br>
